@@ -1,6 +1,6 @@
-# EduPulse Learning Management System (LMS)
+# HAYAT SCHOOL SYSTEM - Learning Management System (LMS)
 
-EduPulse is an enterprise-grade Learning Management System (LMS) built with Next.js 14+ (App Router), TypeScript, and TailwindCSS, designed for Vercel deployment and Supabase PostgreSQL database integration. It adheres to the style guidelines in `academic_precision/DESIGN.md` (Tonal Minimalism, Inter typography, and Professional Teal accents).
+HAYAT SCHOOL SYSTEM is a production-ready Learning Management System (LMS) built with Next.js 14+ (App Router), TypeScript, and TailwindCSS, integrated with a hybrid mock/live Supabase database engine. It incorporates custom logo imagery and sleek vertical button padding for a polished, premium aesthetic.
 
 ---
 
@@ -8,16 +8,18 @@ EduPulse is an enterprise-grade Learning Management System (LMS) built with Next
 
 1. **Role-Based Authentication (RBAC)**
    - **Administrators**: Email/password login with Multi-factor Authentication (MFA) check.
-   - **Teachers**: Email/password login to manage courses, mark attendance, and submit assignment grades.
-   - **Students**: Student ID login (format: `STU-XXXXX-XXXXXX`) with first-time onboarding password configuration.
+   - **Teachers**: Email/password login to manage courses, syllabus modules, mark attendance, and submit assignment grades.
+   - **Students**: Student ID login (format: `STU-XXXXX-XXXXXX`) with first-time onboarding password configurations.
 
 2. **Course & Lesson Management**
    - Syllabus structure (modules and documents/video lesson items).
    - Reorder syllabus modules via dynamic drag-reorder function APIs.
+   - Student Q&A discussion board channels.
 
 3. **Assignment & Grading Hub**
    - Post assignments with due dates, point totals, and custom late submission penalties.
    - Qualitative feedback and rubric evaluation grid for instructor grading.
+   - Student upload portal for file submissions.
 
 4. **Class Student Roster & Attendance**
    - Calendar date picker for teachers to mark student attendance status (Present, Absent, Late, Excused).
@@ -33,7 +35,7 @@ EduPulse is an enterprise-grade Learning Management System (LMS) built with Next
 
 - **Frontend**: Next.js 14 (App Router), TypeScript, TailwindCSS, Recharts, Zustand (State Store).
 - **Backend / Database**: Supabase (PostgreSQL), Storage (Buckets), Row Level Security (RLS).
-- **Tooling**: Zod, React Hook Form, date-fns, Lucide icons.
+- **Tooling**: Zod, React Hook Form, date-fns, Material Symbols.
 
 ---
 
@@ -47,7 +49,7 @@ To run this application locally:
    ```
 
 2. **Configure Environment Variables**:
-   Create a `.env.local` file at the root. Leave Supabase URL fields empty to automatically use the **Mock LocalStorage Database Engine** for local developer sandboxing.
+   Create a `.env.local` file at the root. Leave Supabase URL fields empty to automatically use the **Mock LocalStorage Database Engine** for local sandboxed testing.
    ```env
    NEXT_PUBLIC_SUPABASE_URL=
    NEXT_PUBLIC_SUPABASE_ANON_KEY=
@@ -60,8 +62,8 @@ To run this application locally:
    Open [http://localhost:3000](http://localhost:3000) in your browser.
 
 4. **Demo Logins (Mock Database)**:
-   - **Administrator**: `admin@edupulse.edu` / Password: `Password123!` (Sandbox MFA: `123456`)
-   - **Teacher**: `teacher@edupulse.edu` / Password: `Password123!`
+   - **Administrator**: `admin@hayat.edu` / Password: `Password123!` (Sandbox MFA: `123456`)
+   - **Teacher**: `teacher@hayat.edu` / Password: `Password123!`
    - **Student (Configured)**: ID: `STU-12345-678901` / Password: `Password123!`
    - **Student (Onboarding)**: ID: `STU-99999-999999` (Use this code to test first-time password setup flow).
 
