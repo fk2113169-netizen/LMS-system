@@ -62,10 +62,10 @@ To run this application locally:
    Open [http://localhost:3000](http://localhost:3000) in your browser.
 
 4. **Demo Logins (Mock Database)**:
-   - **Administrator**: `admin@hayat.edu` / Password: `Password123!` (Sandbox MFA: `123456`)
-   - **Teacher**: `teacher@hayat.edu` / Password: `Password123!`
-   - **Student (Configured)**: ID: `STU-12345-678901` / Password: `Password123!`
-   - **Student (Onboarding)**: ID: `STU-99999-999999` (Use this code to test first-time password setup flow).
+   - **Administrator**: `admin@hayat.edu` (Refer to mock-db.ts for sandbox credentials)
+   - **Teacher**: `teacher@hayat.edu` (Refer to mock-db.ts for sandbox credentials)
+   - **Student (Configured)**: ID: `STU-12345-678901` (Refer to mock-db.ts for sandbox credentials)
+   - **Student (Onboarding)**: ID: `STU-99999-999999` (Use this ID to test first-time password onboarding setup flow).
 
 ---
 
