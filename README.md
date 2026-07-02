@@ -62,10 +62,7 @@ To run this application locally:
    Open [http://localhost:3000](http://localhost:3000) in your browser.
 
 4. **Demo Logins (Mock Database)**:
-   - **Administrator**: `admin@hayat.edu` (Refer to mock-db.ts for sandbox credentials)
-   - **Teacher**: `teacher@hayat.edu` (Refer to mock-db.ts for sandbox credentials)
-   - **Student (Configured)**: ID: `STU-12345-678901` (Refer to mock-db.ts for sandbox credentials)
-   - **Student (Onboarding)**: ID: `STU-99999-999999` (Use this ID to test first-time password onboarding setup flow).
+   - Mock credentials, student IDs, and administrator login profiles for sandbox testing are declared inside the local configuration database at `lib/mock-db.ts`. Please refer to that file to obtain testing details.
 
 ---
 
