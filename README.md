@@ -55,11 +55,9 @@ To run this application locally:
    NEXT_PUBLIC_SUPABASE_ANON_KEY=
    ```
 
-3. **Start Development Server**:
-   ```bash
-   npm run dev
-   ```
-   Open [http://localhost:3000](http://localhost:3000) in your browser.
+3. **Access the LMS Portal**:
+   - The production portal is deployed live on Vercel at [https://stitchcreativedesignstudio.vercel.app](https://stitchcreativedesignstudio.vercel.app).
+   - Alternatively, to run the development server locally, execute `npm run dev` and open `http://localhost:3000` in your browser.
 
 4. **Demo Logins (Mock Database)**:
    - Mock credentials, student IDs, and administrator login profiles for sandbox testing are declared inside the local configuration database at `lib/mock-db.ts`. Please refer to that file to obtain testing details.
