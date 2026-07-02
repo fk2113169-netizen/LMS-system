@@ -1,0 +1,98 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --primary: 0 104 95; /* #00685f */
+    --primary-container: 0 131 120; /* #008378 */
+    --secondary: 84 95 115; /* #545f73 */
+    --tertiary: 0 98 141; /* #00628d */
+    --background: 210 40% 98%; /* #f8f9ff */
+    --surface: 255 255% 255%;
+    --text: 11 28 48; /* #0b1c30 */
+    --outline: 109 122 119; /* #6d7a77 */
+  }
+
+  .dark {
+    --primary: 107 216 203; /* Luminous teal */
+    --primary-container: 0 104 95;
+    --secondary: 188 199 222;
+    --tertiary: 137 206 255;
+    --background: 222 47% 11%; /* #0F172A */
+    --surface: 222 47% 17%; /* #1E293B */
+    --text: 234 241% 255%; /* #eaf1ff */
+    --outline: 109 122 119;
+  }
+
+  body {
+    @apply antialiased text-on-surface bg-background-light dark:bg-background-dark font-sans transition-colors duration-200;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+}
+
+/* Material Icons Helper */
+.material-symbols-outlined {
+  font-variation-settings:
+    'FILL' 0,
+    'wght' 400,
+    'GRAD' 0,
+    'opsz' 24;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  vertical-align: middle;
+}
+
+/* Button & Link alignment adjustments */
+button, a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+button.py-md, a.py-md {
+  padding-top: 10px !important;
+  padding-bottom: 10px !important;
+}
+
+button .material-symbols-outlined,
+a .material-symbols-outlined {
+  margin-top: -1px;
+}
+
+/* Micro-animations and custom components */
+.portal-card {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.portal-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 24px -8px rgba(0, 104, 95, 0.15);
+}
+
+.dashboard-sidebar-item {
+  @apply flex items-center gap-md px-lg py-md text-body-sm rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 transition-all duration-150;
+}
+
+.dashboard-sidebar-item.active {
+  @apply bg-primary/10 text-primary font-semibold border-l-4 border-primary rounded-l-none;
+}
+
+/* Scrollbar customizations */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-slate-200 dark:bg-slate-700 rounded-full;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-slate-300 dark:bg-slate-600;
+}

@@ -1,0 +1,697 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>EduPulse LMS - Admin Dashboard</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "tertiary-container": "#007cb1",
+                    "on-secondary": "#ffffff",
+                    "inverse-primary": "#6bd8cb",
+                    "secondary-fixed": "#d8e3fb",
+                    "surface-tint": "#006a61",
+                    "on-surface-variant": "#3d4947",
+                    "tertiary": "#00628d",
+                    "on-tertiary-fixed": "#001e2f",
+                    "inverse-surface": "#213145",
+                    "primary-fixed": "#89f5e7",
+                    "tertiary-fixed-dim": "#89ceff",
+                    "secondary-fixed-dim": "#bcc7de",
+                    "surface": "#f8f9ff",
+                    "primary-container": "#008378",
+                    "outline": "#6d7a77",
+                    "background-dark": "#0F172A",
+                    "background": "#f8f9ff",
+                    "background-light": "#F8FAFC",
+                    "secondary-container": "#d5e0f8",
+                    "student-accent": "#8B5CF6",
+                    "on-secondary-container": "#586377",
+                    "on-secondary-fixed-variant": "#3c475a",
+                    "surface-dim": "#cbdbf5",
+                    "surface-container-low": "#eff4ff",
+                    "error-container": "#ffdad6",
+                    "surface-variant": "#d3e4fe",
+                    "on-primary": "#ffffff",
+                    "outline-variant": "#bcc9c6",
+                    "surface-container-lowest": "#ffffff",
+                    "error": "#EF4444",
+                    "surface-container": "#e5eeff",
+                    "on-primary-container": "#f4fffc",
+                    "tertiary-fixed": "#c9e6ff",
+                    "warning": "#F59E0B",
+                    "secondary": "#545f73",
+                    "surface-dark": "#1E293B",
+                    "surface-container-highest": "#d3e4fe",
+                    "on-secondary-fixed": "#111c2d",
+                    "surface-bright": "#f8f9ff",
+                    "inverse-on-surface": "#eaf1ff",
+                    "on-error": "#ffffff",
+                    "success": "#10B981",
+                    "on-tertiary-container": "#fcfcff",
+                    "primary-fixed-dim": "#6bd8cb",
+                    "on-background": "#0b1c30",
+                    "surface-container-high": "#dce9ff",
+                    "on-surface": "#0b1c30",
+                    "primary": "#00685f",
+                    "on-primary-fixed": "#00201d",
+                    "on-error-container": "#93000a",
+                    "on-tertiary": "#ffffff",
+                    "on-primary-fixed-variant": "#005049",
+                    "on-tertiary-fixed-variant": "#004c6e"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "xl": "32px",
+                    "margin-mobile": "16px",
+                    "md": "16px",
+                    "sm": "8px",
+                    "base": "8px",
+                    "gutter": "24px",
+                    "margin-desktop": "32px",
+                    "xs": "4px",
+                    "lg": "24px",
+                    "2xl": "48px"
+            },
+            "fontFamily": {
+                    "headline-sm": [
+                            "Inter"
+                    ],
+                    "body-md": [
+                            "Inter"
+                    ],
+                    "headline-lg-mobile": [
+                            "Inter"
+                    ],
+                    "body-lg": [
+                            "Inter"
+                    ],
+                    "headline-md": [
+                            "Inter"
+                    ],
+                    "title-lg": [
+                            "Inter"
+                    ],
+                    "body-sm": [
+                            "Inter"
+                    ],
+                    "headline-lg": [
+                            "Inter"
+                    ],
+                    "code-sm": [
+                            "Inter"
+                    ],
+                    "display-lg": [
+                            "Inter"
+                    ],
+                    "label-md": [
+                            "Inter"
+                    ]
+            },
+            "fontSize": {
+                    "headline-sm": [
+                            "20px",
+                            {
+                                    "lineHeight": "28px",
+                                    "fontWeight": "600"
+                            }
+                    ],
+                    "body-md": [
+                            "16px",
+                            {
+                                    "lineHeight": "24px",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "headline-lg-mobile": [
+                            "24px",
+                            {
+                                    "lineHeight": "32px",
+                                    "fontWeight": "600"
+                            }
+                    ],
+                    "body-lg": [
+                            "18px",
+                            {
+                                    "lineHeight": "28px",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "headline-md": [
+                            "24px",
+                            {
+                                    "lineHeight": "32px",
+                                    "fontWeight": "600"
+                            }
+                    ],
+                    "title-lg": [
+                            "18px",
+                            {
+                                    "lineHeight": "28px",
+                                    "fontWeight": "500"
+                            }
+                    ],
+                    "body-sm": [
+                            "14px",
+                            {
+                                    "lineHeight": "20px",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "headline-lg": [
+                            "32px",
+                            {
+                                    "lineHeight": "40px",
+                                    "letterSpacing": "-0.01em",
+                                    "fontWeight": "600"
+                            }
+                    ],
+                    "code-sm": [
+                            "13px",
+                            {
+                                    "lineHeight": "18px",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "display-lg": [
+                            "48px",
+                            {
+                                    "lineHeight": "60px",
+                                    "letterSpacing": "-0.02em",
+                                    "fontWeight": "700"
+                            }
+                    ],
+                    "label-md": [
+                            "12px",
+                            {
+                                    "lineHeight": "16px",
+                                    "letterSpacing": "0.05em",
+                                    "fontWeight": "600"
+                            }
+                    ]
+            }
+    },
+        },
+      }
+    </script>
+<style>
+        body {
+            background-color: theme('colors.background-light');
+        }
+    </style>
+</head>
+<body class="font-body-md text-on-surface antialiased flex flex-col md:flex-row min-h-screen">
+<!-- TopNavBar (Mobile) / Top Row Content (Desktop) -->
+<header class="md:hidden sticky top-0 z-40 flex items-center justify-between px-lg h-16 w-full bg-surface-container-lowest border-b border-outline-variant shadow-sm transition-colors duration-200">
+<div class="flex items-center gap-md">
+<span class="material-symbols-outlined text-primary cursor-pointer hover:bg-surface-container transition-colors p-sm rounded-full" onclick="document.getElementById('mobile-menu').classList.toggle('hidden')">menu</span>
+<div class="text-title-lg font-title-lg font-bold text-primary">EduPulse LMS</div>
+</div>
+<div class="flex items-center gap-md">
+<span class="material-symbols-outlined text-on-surface-variant cursor-pointer hover:bg-surface-container transition-colors p-sm rounded-full">search</span>
+<span class="material-symbols-outlined text-on-surface-variant cursor-pointer hover:bg-surface-container transition-colors p-sm rounded-full relative">
+                notifications
+                <span class="absolute top-1 right-1 w-2 h-2 bg-error rounded-full"></span>
+</span>
+<img alt="User profile avatar" class="w-8 h-8 rounded-full object-cover border border-outline-variant cursor-pointer" data-alt="A professional headshot of a school administrator in a bright, modern office setting. They are wearing business casual attire. The lighting is soft and natural. Deep blues and teals are subtly present in the background decor." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAENKKCFYFppZSGOjHj--SJKDZBHzgT1UNvIsa05ihjvVqTw3mkg8JFgI4-YVlVZ_tVkj_32ZoIIDCBzdCoa1bn2MDmLWVSWwGj76PFPiv7asB5jpv7CxCusp6chTkyoDoaLKxdgUQlCcnLUEs6rPrv_CqtQ7zRfyhdL1JJlula8iSM079kyAnKootSqfh7SjYLf0k7xGUp3-khlC5_qE-dQ3ZbVJz5je_JrFtL1nMCmUIhwMeU9s6B"/>
+</div>
+</header>
+<!-- Mobile Menu Overlay -->
+<div class="hidden md:hidden fixed inset-0 z-50 bg-background-dark/50 backdrop-blur-sm transition-opacity" id="mobile-menu">
+<div class="w-64 h-full bg-surface flex flex-col shadow-xl animate-[slideIn_0.2s_ease-out]">
+<div class="p-lg flex items-center justify-between border-b border-outline-variant">
+<div class="flex items-center gap-md">
+<img alt="Institution Logo" class="w-8 h-8 object-contain" data-alt="A minimalist logo representing an academy or institution. It features an abstract geometric shape resembling a book and a spark. The colors are deep teal and bright cyan. Clean, vector style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB8VFpLcvLKXrUY_t7zZncuTLwsp733-LGY8lhKmTT9O5QxGsBOMaJ25p5oLdKn1TQakOeNbMzcGspuVlOv2JkZoQihS_JctvJ2Ys6TRpdvSxEwpS0Q_l0b7V_DBh5Lq4AN5VaYSeKkbKuR6-B0NC-7mlvCEfNLMPZ6d4nJY4za8oWLxBsy92NN_FqX6rRtw--ANohK9jFBuxm222H5m3-8sagEa1K5t82jIc9dxhiA0LD_dFj12O9U"/>
+<div>
+<div class="font-headline-sm text-headline-sm font-bold text-primary">EduPulse Academy</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">Management Portal</div>
+</div>
+</div>
+<span class="material-symbols-outlined cursor-pointer text-on-surface-variant" onclick="document.getElementById('mobile-menu').classList.add('hidden')">close</span>
+</div>
+<div class="flex-1 overflow-y-auto py-md flex flex-col gap-sm">
+<!-- Navigation Items -->
+<a class="flex items-center gap-md bg-primary-container/10 text-primary border-l-4 border-primary px-lg py-md font-label-md text-label-md opacity-80 transition-opacity duration-150" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">dashboard</span>
+                    Dashboard
+                </a>
+<a class="flex items-center gap-md text-on-surface-variant px-lg py-md hover:bg-surface-container-low transition-all font-label-md text-label-md" href="#">
+<span class="material-symbols-outlined">school</span>
+                    Courses
+                </a>
+<a class="flex items-center gap-md text-on-surface-variant px-lg py-md hover:bg-surface-container-low transition-all font-label-md text-label-md" href="#">
+<span class="material-symbols-outlined">group</span>
+                    Users
+                </a>
+<a class="flex items-center gap-md text-on-surface-variant px-lg py-md hover:bg-surface-container-low transition-all font-label-md text-label-md" href="#">
+<span class="material-symbols-outlined">calendar_today</span>
+                    Schedule
+                </a>
+<a class="flex items-center gap-md text-on-surface-variant px-lg py-md hover:bg-surface-container-low transition-all font-label-md text-label-md" href="#">
+<span class="material-symbols-outlined">analytics</span>
+                    Reports
+                </a>
+<a class="flex items-center gap-md text-on-surface-variant px-lg py-md hover:bg-surface-container-low transition-all font-label-md text-label-md" href="#">
+<span class="material-symbols-outlined">settings</span>
+                    Settings
+                </a>
+</div>
+<div class="p-lg border-t border-outline-variant flex flex-col gap-sm">
+<button class="w-full bg-primary text-on-primary py-sm px-md rounded-lg font-label-md text-label-md flex items-center justify-center gap-sm hover:bg-primary/90 transition-colors">
+<span class="material-symbols-outlined">add</span> Create New
+                </button>
+<div class="mt-md flex flex-col gap-sm">
+<a class="flex items-center gap-md text-on-surface-variant px-md py-sm hover:bg-surface-container-low transition-all font-label-md text-label-md rounded-md" href="#">
+<span class="material-symbols-outlined">help</span> Help Center
+                    </a>
+<a class="flex items-center gap-md text-on-surface-variant px-md py-sm hover:bg-surface-container-low transition-all font-label-md text-label-md rounded-md" href="#">
+<span class="material-symbols-outlined">logout</span> Logout
+                    </a>
+</div>
+</div>
+</div>
+</div>
+<!-- SideNavBar (Desktop) -->
+<nav class="hidden md:flex flex-col fixed left-0 top-0 h-full w-[280px] border-r border-outline-variant z-50 bg-surface">
+<div class="p-lg flex items-center gap-md border-b border-outline-variant">
+<img alt="Institution Logo" class="w-10 h-10 object-contain rounded-md bg-surface-container-lowest p-1" data-alt="A minimalist logo representing an academy or institution. It features an abstract geometric shape resembling a book and a spark. The colors are deep teal and bright cyan. Clean, vector style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCxFm_ZI0c8aJW-FDX1YjSXFcoql2q6dEVtepy4aBa0NOzGgAzUg9IR_ACg1TsA95ifhiTVX2G2AAKCtTTMlucZ_UWuzoxogwq-BDMETHp0UBpp3o5BJ_p7ioUQF7iLRxPESPmbSgCwR_1XtE8gk25TErbxZlGHCffqzKvbuEd7B5pcTCxuNd0rvC-4J2GWsCGdzKtUlZOJsZGPYpRFSezB4ECG_0ZdhpkkNXjm3Mh_04rZQ-yRfrHv"/>
+<div>
+<div class="font-headline-sm text-headline-sm font-bold text-primary">EduPulse Academy</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">Management Portal</div>
+</div>
+</div>
+<div class="p-lg">
+<button class="w-full bg-primary text-on-primary py-md px-md rounded-lg font-label-md text-label-md flex items-center justify-center gap-sm hover:bg-primary/90 transition-colors shadow-sm hover:shadow-md">
+<span class="material-symbols-outlined text-[18px]">add</span> Create New
+            </button>
+</div>
+<div class="flex-1 overflow-y-auto py-md flex flex-col gap-xs px-md">
+<!-- Active Tab -->
+<a class="flex items-center gap-md bg-primary-container/10 text-primary border-l-4 border-primary px-md py-md rounded-r-lg font-label-md text-label-md scale-[0.98] transition-transform" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">dashboard</span>
+                Dashboard
+            </a>
+<!-- Inactive Tabs -->
+<a class="flex items-center gap-md text-on-surface-variant px-md py-md hover:bg-surface-container-low transition-all font-label-md text-label-md rounded-lg border-l-4 border-transparent hover:border-outline-variant" href="#">
+<span class="material-symbols-outlined">school</span>
+                Courses
+            </a>
+<a class="flex items-center gap-md text-on-surface-variant px-md py-md hover:bg-surface-container-low transition-all font-label-md text-label-md rounded-lg border-l-4 border-transparent hover:border-outline-variant" href="#">
+<span class="material-symbols-outlined">group</span>
+                Users
+            </a>
+<a class="flex items-center gap-md text-on-surface-variant px-md py-md hover:bg-surface-container-low transition-all font-label-md text-label-md rounded-lg border-l-4 border-transparent hover:border-outline-variant" href="#">
+<span class="material-symbols-outlined">calendar_today</span>
+                Schedule
+            </a>
+<a class="flex items-center gap-md text-on-surface-variant px-md py-md hover:bg-surface-container-low transition-all font-label-md text-label-md rounded-lg border-l-4 border-transparent hover:border-outline-variant" href="#">
+<span class="material-symbols-outlined">analytics</span>
+                Reports
+            </a>
+<a class="flex items-center gap-md text-on-surface-variant px-md py-md hover:bg-surface-container-low transition-all font-label-md text-label-md rounded-lg border-l-4 border-transparent hover:border-outline-variant" href="#">
+<span class="material-symbols-outlined">settings</span>
+                Settings
+            </a>
+</div>
+<div class="p-md border-t border-outline-variant flex flex-col gap-xs bg-surface-container-lowest/50">
+<a class="flex items-center gap-md text-on-surface-variant px-md py-sm hover:bg-surface-container-low transition-all font-label-md text-label-md rounded-lg" href="#">
+<span class="material-symbols-outlined text-[18px]">help</span> Help Center
+            </a>
+<a class="flex items-center gap-md text-on-surface-variant px-md py-sm hover:bg-surface-container-low transition-all font-label-md text-label-md rounded-lg text-error hover:bg-error-container/20" href="#">
+<span class="material-symbols-outlined text-[18px]">logout</span> Logout
+            </a>
+</div>
+</nav>
+<!-- Main Content Canvas -->
+<main class="flex-1 md:ml-[280px] w-full min-h-screen pb-2xl">
+<!-- Desktop Header Area (Search & Profile) -->
+<div class="hidden md:flex items-center justify-between px-2xl py-lg bg-surface-container-lowest/80 backdrop-blur-md sticky top-0 z-30 border-b border-outline-variant">
+<div class="relative w-96">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-on-surface-variant">search</span>
+<input class="w-full pl-10 pr-4 py-2 bg-surface border border-outline-variant rounded-lg font-body-sm text-body-sm focus:outline-none focus:border-primary focus:ring-2 focus:ring-primary/20 transition-all" placeholder="Search students, courses, or metrics..." type="text"/>
+</div>
+<div class="flex items-center gap-lg">
+<button class="relative p-2 text-on-surface-variant hover:bg-surface-container rounded-full transition-colors">
+<span class="material-symbols-outlined">notifications</span>
+<span class="absolute top-1.5 right-1.5 w-2 h-2 bg-error rounded-full border border-surface-container-lowest"></span>
+</button>
+<button class="p-2 text-on-surface-variant hover:bg-surface-container rounded-full transition-colors">
+<span class="material-symbols-outlined">help</span>
+</button>
+<div class="flex items-center gap-sm pl-md border-l border-outline-variant cursor-pointer group">
+<img alt="User profile avatar" class="w-9 h-9 rounded-full object-cover border border-outline-variant group-hover:border-primary transition-colors" data-alt="A professional headshot of a school administrator in a bright, modern office setting. They are wearing business casual attire. The lighting is soft and natural. Deep blues and teals are subtly present in the background decor." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBLmA_YIaW1-llMnf2TZLe9sFDYRwLwagbqhkBuRebjUqzNFu9zg7rXp6dSnO8vxE79oTXajCiJaIJk3doUAzS0uI0r0UPMzwWQtuSZwdEzQkBsMjMReOmeLlxJwaH5ZCiSIcDnVy65F1oXZdboSK5hLZVUDmTN3-RF5Yfwdm5jeYNGOL2ACybWViqI_GK5azY3SFE0qGJdOh_eEBcMKKoNKN1osSDkiu1SZHcdNezP4OadfhN6owYP"/>
+<div class="hidden lg:block">
+<div class="font-label-md text-label-md text-on-surface">Dr. Sarah Jenkins</div>
+<div class="font-body-sm text-[11px] text-on-surface-variant">System Administrator</div>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary transition-colors">arrow_drop_down</span>
+</div>
+</div>
+</div>
+<div class="p-margin-mobile md:p-margin-desktop max-w-[1440px] mx-auto flex flex-col gap-lg md:gap-2xl">
+<!-- Page Header -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-md">
+<div>
+<h1 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface">Overview</h1>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">Welcome back. Here's a summary of the system's current status.</p>
+</div>
+<div class="flex items-center gap-sm">
+<button class="px-md py-2 border border-outline-variant rounded-lg font-label-md text-label-md text-on-surface hover:bg-surface-container-low transition-colors flex items-center gap-xs">
+<span class="material-symbols-outlined text-[18px]">download</span> Export Report
+                    </button>
+<button class="px-md py-2 bg-surface-container border border-outline-variant rounded-lg font-label-md text-label-md text-primary hover:bg-surface-container-high transition-colors flex items-center gap-xs">
+<span class="material-symbols-outlined text-[18px]">date_range</span> Last 30 Days
+                    </button>
+</div>
+</div>
+<!-- Metric Cards (Bento Grid Style) -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-md md:gap-lg">
+<!-- Total Students -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-lg flex flex-col justify-between h-32 hover:shadow-[0_4px_12px_rgba(0,0,0,0.05)] transition-shadow group">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface-variant">Total Students</span>
+<div class="w-8 h-8 rounded-full bg-primary-container/10 flex items-center justify-center text-primary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-[18px]">school</span>
+</div>
+</div>
+<div class="flex items-end justify-between">
+<span class="font-display-lg text-display-lg text-on-surface">12,450</span>
+<span class="font-body-sm text-body-sm text-success flex items-center mb-2">
+<span class="material-symbols-outlined text-[16px]">arrow_upward</span> 4.2%
+                        </span>
+</div>
+</div>
+<!-- Active Teachers -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-lg flex flex-col justify-between h-32 hover:shadow-[0_4px_12px_rgba(0,0,0,0.05)] transition-shadow group">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface-variant">Active Teachers</span>
+<div class="w-8 h-8 rounded-full bg-tertiary-container/10 flex items-center justify-center text-tertiary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-[18px]">person_4</span>
+</div>
+</div>
+<div class="flex items-end justify-between">
+<span class="font-display-lg text-display-lg text-on-surface">842</span>
+<span class="font-body-sm text-body-sm text-success flex items-center mb-2">
+<span class="material-symbols-outlined text-[16px]">arrow_upward</span> 1.1%
+                        </span>
+</div>
+</div>
+<!-- Active Courses -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-lg flex flex-col justify-between h-32 hover:shadow-[0_4px_12px_rgba(0,0,0,0.05)] transition-shadow group">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface-variant">Active Courses</span>
+<div class="w-8 h-8 rounded-full bg-warning/10 flex items-center justify-center text-warning group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-[18px]">library_books</span>
+</div>
+</div>
+<div class="flex items-end justify-between">
+<span class="font-display-lg text-display-lg text-on-surface">1,124</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant flex items-center mb-2">
+<span class="material-symbols-outlined text-[16px]">horizontal_rule</span> 0%
+                        </span>
+</div>
+</div>
+<!-- System Health -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-lg flex flex-col justify-between h-32 hover:shadow-[0_4px_12px_rgba(0,0,0,0.05)] transition-shadow group relative overflow-hidden">
+<div class="absolute right-0 top-0 w-32 h-32 bg-success/5 rounded-bl-full pointer-events-none"></div>
+<div class="flex items-center justify-between relative z-10">
+<span class="font-label-md text-label-md text-on-surface-variant">System Health</span>
+<div class="w-8 h-8 rounded-full bg-success/10 flex items-center justify-center text-success group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-[18px]">check_circle</span>
+</div>
+</div>
+<div class="flex items-end justify-between relative z-10">
+<span class="font-display-lg text-display-lg text-on-surface">99.9%</span>
+<span class="font-body-sm text-body-sm text-success flex items-center mb-2">
+                            Uptime
+                        </span>
+</div>
+</div>
+</div>
+<!-- Main Data Area (Chart & Activity) -->
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-md md:gap-lg">
+<!-- Chart Area -->
+<div class="lg:col-span-2 bg-surface-container-lowest border border-outline-variant rounded-xl p-lg flex flex-col min-h-[400px]">
+<div class="flex items-center justify-between mb-lg">
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">System Usage / Login Activity</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Daily unique active users across all roles.</p>
+</div>
+<button class="p-2 text-on-surface-variant hover:bg-surface-container rounded-full transition-colors">
+<span class="material-symbols-outlined">more_vert</span>
+</button>
+</div>
+<!-- Chart Placeholder / Visualization Area -->
+<div class="flex-1 relative w-full rounded-lg bg-surface-container-lowest overflow-hidden border border-outline-variant/50">
+<!-- Simulated Grid Lines -->
+<div class="absolute inset-0 flex flex-col justify-between py-8 px-4 opacity-10 pointer-events-none">
+<div class="w-full border-t border-on-surface-variant"></div>
+<div class="w-full border-t border-on-surface-variant"></div>
+<div class="w-full border-t border-on-surface-variant"></div>
+<div class="w-full border-t border-on-surface-variant"></div>
+<div class="w-full border-t border-on-surface-variant"></div>
+</div>
+<!-- Simulated Bar Chart (CSS based for structure) -->
+<div class="absolute bottom-12 left-10 right-4 h-64 flex items-end justify-between gap-1 sm:gap-2 px-2">
+<!-- Generating randomish bars for visual effect -->
+<script>
+                                for(let i=0; i<14; i++) {
+                                    let h = Math.floor(Math.random() * 60) + 20;
+                                    let h2 = Math.floor(Math.random() * 30) + 10;
+                                    document.write(`
+                                        <div class="flex flex-col justify-end h-full w-full max-w-[40px] group relative cursor-pointer">
+                                            <!-- Tooltip -->
+                                            <div class="opacity-0 group-hover:opacity-100 absolute -top-10 left-1/2 -translate-x-1/2 bg-inverse-surface text-inverse-on-surface text-[10px] py-1 px-2 rounded pointer-events-none transition-opacity whitespace-nowrap z-10">
+                                                Day ${i+1}: ${h+h2}k
+                                            </div>
+                                            <!-- Teacher Bar -->
+                                            <div class="w-full bg-tertiary-container/80 rounded-t-sm group-hover:bg-tertiary transition-colors" style="height: ${h2}%"></div>
+                                            <!-- Student Bar -->
+                                            <div class="w-full bg-primary/80 group-hover:bg-primary transition-colors" style="height: ${h}%"></div>
+                                        </div>
+                                    `);
+                                }
+                             </script>
+</div>
+<!-- X Axis Labels -->
+<div class="absolute bottom-4 left-10 right-4 flex justify-between px-2 font-label-md text-[10px] text-on-surface-variant">
+<span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span>
+<span class="hidden sm:inline">Mon</span><span class="hidden sm:inline">Tue</span><span class="hidden sm:inline">Wed</span><span class="hidden sm:inline">Thu</span><span class="hidden sm:inline">Fri</span><span class="hidden sm:inline">Sat</span><span class="hidden sm:inline">Sun</span>
+</div>
+<!-- Y Axis Labels -->
+<div class="absolute bottom-12 left-2 top-8 flex flex-col justify-between font-label-md text-[10px] text-on-surface-variant items-end pr-2">
+<span>15k</span><span>12k</span><span>9k</span><span>6k</span><span>3k</span><span>0</span>
+</div>
+<!-- Legend -->
+<div class="absolute top-4 right-4 flex gap-md bg-surface-container-lowest/80 backdrop-blur px-3 py-1 rounded-full border border-outline-variant/30">
+<div class="flex items-center gap-xs font-label-md text-[10px] text-on-surface-variant">
+<span class="w-2 h-2 rounded-full bg-primary"></span> Students
+                            </div>
+<div class="flex items-center gap-xs font-label-md text-[10px] text-on-surface-variant">
+<span class="w-2 h-2 rounded-full bg-tertiary-container"></span> Teachers
+                            </div>
+</div>
+</div>
+</div>
+<!-- Recent Activity Feed -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-lg flex flex-col h-[400px]">
+<div class="flex items-center justify-between mb-md border-b border-outline-variant pb-sm">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Recent Activity</h2>
+<button class="font-label-md text-label-md text-primary hover:text-primary/80 transition-colors">View All</button>
+</div>
+<div class="flex-1 overflow-y-auto pr-sm -mr-sm space-y-md custom-scrollbar">
+<!-- Activity Item 1 -->
+<div class="flex gap-md group cursor-pointer p-2 -mx-2 rounded-lg hover:bg-surface-container-low transition-colors">
+<div class="relative mt-1">
+<div class="w-8 h-8 rounded-full bg-primary-container/20 flex items-center justify-center text-primary z-10 relative border-2 border-surface-container-lowest">
+<span class="material-symbols-outlined text-[16px]">campaign</span>
+</div>
+<div class="absolute top-8 left-1/2 -translate-x-1/2 w-[2px] h-10 bg-outline-variant/30 group-last:hidden"></div>
+</div>
+<div class="flex-1">
+<p class="font-body-sm text-body-sm text-on-surface leading-tight">System-wide maintenance scheduled for <span class="font-semibold">Aug 15</span>.</p>
+<span class="font-label-md text-[10px] text-on-surface-variant mt-1 block">10 mins ago • System Admin</span>
+</div>
+</div>
+<!-- Activity Item 2 -->
+<div class="flex gap-md group cursor-pointer p-2 -mx-2 rounded-lg hover:bg-surface-container-low transition-colors">
+<div class="relative mt-1">
+<img alt="Course thumb" class="w-8 h-8 rounded-full object-cover z-10 relative border-2 border-surface-container-lowest" data-alt="A small square thumbnail image representing a high school biology course. It shows a stylized microscope and DNA strand on a teal background. Clean, vector style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD3lpAw6YrhDy5rLFRKQohrWMlRRm_szalIrbEP1Q7ky4-f3zLDZB3xg1t-TrHsz5DxPoqhGt6fhfkkJVa4HTnCcQBq3GJeJs0488OiCmYwHj8vHrXCeQ_C7kRtyrrKiYi0a9U-8D0305lapssSU-etO8nxyGyn8n9a0w14sWnuG1tgiWbya-2xghLh4Hmrky8cMh6wMHHP2HOjPPIRkjTLiISVrVCpycIQNKrBjpCnghFb68CshNLW"/>
+<div class="absolute top-8 left-1/2 -translate-x-1/2 w-[2px] h-10 bg-outline-variant/30 group-last:hidden"></div>
+</div>
+<div class="flex-1">
+<p class="font-body-sm text-body-sm text-on-surface leading-tight">New course <span class="font-semibold text-primary">"Advanced Biology 301"</span> was published.</p>
+<span class="font-label-md text-[10px] text-on-surface-variant mt-1 block">2 hours ago • Prof. E. Carter</span>
+</div>
+</div>
+<!-- Activity Item 3 -->
+<div class="flex gap-md group cursor-pointer p-2 -mx-2 rounded-lg hover:bg-surface-container-low transition-colors">
+<div class="relative mt-1">
+<div class="w-8 h-8 rounded-full bg-error-container text-on-error-container flex items-center justify-center z-10 relative border-2 border-surface-container-lowest">
+<span class="material-symbols-outlined text-[16px]">warning</span>
+</div>
+<div class="absolute top-8 left-1/2 -translate-x-1/2 w-[2px] h-10 bg-outline-variant/30 group-last:hidden"></div>
+</div>
+<div class="flex-1">
+<p class="font-body-sm text-body-sm text-on-surface leading-tight">Failed login attempt spike detected from <span class="font-mono text-[11px] bg-surface-container px-1 rounded">IP: 192.168.x.x</span></p>
+<span class="font-label-md text-[10px] text-on-surface-variant mt-1 block">5 hours ago • Security Bot</span>
+</div>
+</div>
+<!-- Activity Item 4 -->
+<div class="flex gap-md group cursor-pointer p-2 -mx-2 rounded-lg hover:bg-surface-container-low transition-colors">
+<div class="relative mt-1">
+<div class="w-8 h-8 rounded-full bg-success/20 text-success flex items-center justify-center z-10 relative border-2 border-surface-container-lowest">
+<span class="material-symbols-outlined text-[16px]">group_add</span>
+</div>
+</div>
+<div class="flex-1">
+<p class="font-body-sm text-body-sm text-on-surface leading-tight">Batch import of <span class="font-semibold">250 new student accounts</span> completed successfully.</p>
+<span class="font-label-md text-[10px] text-on-surface-variant mt-1 block">Yesterday • Admin API</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Bottom Data Table / Quick Actions Area -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl overflow-hidden">
+<div class="p-lg border-b border-outline-variant flex items-center justify-between bg-surface-container-lowest sticky top-0">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Pending Administrative Tasks</h2>
+<div class="flex gap-sm">
+<button class="p-1.5 text-on-surface-variant border border-outline-variant rounded hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined text-[18px]">filter_list</span>
+</button>
+</div>
+</div>
+<div class="overflow-x-auto w-full">
+<table class="w-full text-left border-collapse min-w-[600px]">
+<thead>
+<tr class="bg-[#F1F5F9] border-b border-outline-variant">
+<th class="p-md font-label-md text-label-md text-on-surface-variant font-medium">Task / Request</th>
+<th class="p-md font-label-md text-label-md text-on-surface-variant font-medium">Requested By</th>
+<th class="p-md font-label-md text-label-md text-on-surface-variant font-medium">Date</th>
+<th class="p-md font-label-md text-label-md text-on-surface-variant font-medium">Priority</th>
+<th class="p-md font-label-md text-label-md text-on-surface-variant font-medium text-right">Actions</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-outline-variant/50">
+<!-- Row 1 -->
+<tr class="hover:bg-surface-container-low transition-colors group">
+<td class="p-md">
+<div class="font-body-sm text-body-sm text-on-surface font-medium">Course Capacity Increase</div>
+<div class="font-label-md text-[11px] text-on-surface-variant">Intro to Physics 101</div>
+</td>
+<td class="p-md">
+<div class="flex items-center gap-sm">
+<div class="w-6 h-6 rounded-full bg-tertiary-container/20 flex items-center justify-center text-tertiary font-label-md text-[10px]">JD</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Dr. J. Doe</span>
+</div>
+</td>
+<td class="p-md font-body-sm text-body-sm text-on-surface-variant">Today, 09:41 AM</td>
+<td class="p-md">
+<span class="inline-flex items-center px-2 py-0.5 rounded text-[11px] font-medium bg-warning/10 text-warning border border-warning/20">Medium</span>
+</td>
+<td class="p-md text-right">
+<div class="flex items-center justify-end gap-xs opacity-0 group-hover:opacity-100 transition-opacity">
+<button class="w-8 h-8 rounded-full hover:bg-success/10 text-success flex items-center justify-center transition-colors" title="Approve">
+<span class="material-symbols-outlined text-[18px]">check</span>
+</button>
+<button class="w-8 h-8 rounded-full hover:bg-error/10 text-error flex items-center justify-center transition-colors" title="Deny">
+<span class="material-symbols-outlined text-[18px]">close</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 2 -->
+<tr class="hover:bg-surface-container-low transition-colors group">
+<td class="p-md">
+<div class="font-body-sm text-body-sm text-on-surface font-medium">Password Reset Override</div>
+<div class="font-label-md text-[11px] text-on-surface-variant">User ID: #84920</div>
+</td>
+<td class="p-md">
+<div class="flex items-center gap-sm">
+<div class="w-6 h-6 rounded-full bg-primary-container/20 flex items-center justify-center text-primary font-label-md text-[10px]">SA</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Support Agent</span>
+</div>
+</td>
+<td class="p-md font-body-sm text-body-sm text-on-surface-variant">Yesterday</td>
+<td class="p-md">
+<span class="inline-flex items-center px-2 py-0.5 rounded text-[11px] font-medium bg-error/10 text-error border border-error/20">High</span>
+</td>
+<td class="p-md text-right">
+<div class="flex items-center justify-end gap-xs opacity-0 group-hover:opacity-100 transition-opacity">
+<button class="w-8 h-8 rounded-full hover:bg-surface-container text-on-surface-variant flex items-center justify-center transition-colors" title="View Details">
+<span class="material-symbols-outlined text-[18px]">visibility</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 3 -->
+<tr class="hover:bg-surface-container-low transition-colors group">
+<td class="p-md">
+<div class="font-body-sm text-body-sm text-on-surface font-medium">New Department Integration</div>
+<div class="font-label-md text-[11px] text-on-surface-variant">Fine Arts Dept. LMS Sync</div>
+</td>
+<td class="p-md">
+<div class="flex items-center gap-sm">
+<div class="w-6 h-6 rounded-full bg-surface-variant flex items-center justify-center text-on-surface-variant font-label-md text-[10px]">SYS</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">System Auto</span>
+</div>
+</td>
+<td class="p-md font-body-sm text-body-sm text-on-surface-variant">Oct 12, 2023</td>
+<td class="p-md">
+<span class="inline-flex items-center px-2 py-0.5 rounded text-[11px] font-medium bg-surface-container-high text-on-surface-variant border border-outline-variant">Low</span>
+</td>
+<td class="p-md text-right">
+<div class="flex items-center justify-end gap-xs opacity-0 group-hover:opacity-100 transition-opacity">
+<button class="w-8 h-8 rounded-full hover:bg-primary/10 text-primary flex items-center justify-center transition-colors" title="Review">
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="p-sm border-t border-outline-variant bg-surface-container-lowest text-center">
+<button class="font-label-md text-label-md text-primary hover:text-primary/80 transition-colors py-2 px-4 rounded hover:bg-primary/5">View All Tasks</button>
+</div>
+</div>
+</div>
+</main>
+<style>
+        /* Custom Scrollbar for inner areas */
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 4px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background-color: theme('colors.outline-variant');
+            border-radius: 10px;
+        }
+        .custom-scrollbar:hover::-webkit-scrollbar-thumb {
+            background-color: theme('colors.outline');
+        }
+        
+        @keyframes slideIn {
+            from { transform: translateX(-100%); }
+            to { transform: translateX(0); }
+        }
+    </style>
+</body></html>
